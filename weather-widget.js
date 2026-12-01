@@ -284,4 +284,4 @@ class WeatherWidget extends HTMLElement {
 
 customElements.define('weather-widget', WeatherWidget);
 
-// Weitere Metadaten Anzeigen, Wettercode-Liste erweitern, Daten der vergangenheit Grafisch, unterschiedliche Wetterdienste für Vorhersagen graphisch darstellen
+// Weitere Metadaten Anzeigen + , Wettercode-Liste erweitern + , Daten der vergangenheit Grafisch + , unterschiedliche Wetterdienste für Vorhersagen graphisch darstellen
